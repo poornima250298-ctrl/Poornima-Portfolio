@@ -1,0 +1,10 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = https://github.com/poornima250298-ctrl/Poornima-Portfolio.git
+	fetch = +refs/heads/*:refs/remotes/origin/*

@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Poornima M – Aspiring Software Developer | BE CSE Student at Rajalakshmi Institute of Technology, Chennai. Portfolio showcasing projects, skills, and achievements.">
+    <meta name="keywords"
+        content="Poornima M, Portfolio, Software Developer, CSE Student, Rajalakshmi Institute of Technology, Web Developer, Computer Science">
+    <meta name="author" content="Poornima M">
+    <meta name="theme-color" content="#7c3aed">
+
+    <title>Poornima M | Portfolio</title>
+
+    <!-- Favicon placeholder -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💜</text></svg>">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- AOS (Animate on Scroll) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- ==============================
+         PRELOADER
+    ============================== -->
+    <div id="preloader" class="preloader" aria-label="Loading">
+        <div class="preloader-inner">
+            <div class="preloader-ring"></div>
+            <span class="preloader-text">PM</span>
+        </div>
+    </div>
+
+    <!-- ==============================
+         NAVIGATION BAR
+    ============================== -->
+    <header id="navbar" class="navbar">
+        <div class="container navbar-container">
+            <!-- Logo -->
+            <a href="#home" class="navbar-logo" aria-label="Poornima M – Home">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-name">Poornima</span>
+                <span class="logo-slash"> /</span>
+                <span class="logo-bracket">&gt;</span>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="navbar-nav" id="navbarNav" aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                    <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+                    <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+                    <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+                    <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+                    <li><a href="#certifications" class="nav-link" data-section="certifications">Certifications</a></li>
+                    <li><a href="#achievements" class="nav-link" data-section="achievements">Achievements</a></li>
+                    <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Right Side Controls -->
+            <div class="navbar-controls">
+                <!-- Theme Toggle -->
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode" title="Toggle theme">
+                    <i class="fas fa-moon" id="themeIcon"></i>
+                </button>
+
+                <!-- Mobile Menu Toggle -->
+                <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ==============================
+             HERO / HOME SECTION
+        ============================== -->
+        <section id="home" class="section hero-section">
+            <!-- Animated Background Particles -->
+            <div class="hero-bg-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+                <div class="shape shape-5"></div>
+            </div>
+
+            <div class="container hero-container">
+                <div class="hero-content" data-aos="fade-right" data-aos-duration="1000">
+                    <p class="hero-greeting">Hello, World! <span class="wave" aria-hidden="true">👋</span></p>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="highlight">Poornima M</span>
+                    </h1>
+                    <div class="hero-subtitle-wrapper">
+                        <span class="hero-subtitle" id="typedText"></span>
+                        <span class="typed-cursor" aria-hidden="true">|</span>
+                    </div>
+                    <p class="hero-description">
+                        A passionate 2nd-year Computer Science and Engineering student at
+                        <strong>Rajalakshmi Institute of Technology, Chennai</strong>.
+                        I love building things with code and exploring new technologies.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="fas fa-rocket"></i> View My Projects
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            <i class="fas fa-envelope"></i> Contact Me
+                        </a>
+                    </div>
+                    <div class="hero-social-links">
+                        <a href="#" class="social-link" aria-label="GitHub" title="GitHub" target="_blank"
+                            rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link" aria-label="LinkedIn" title="LinkedIn" target="_blank"
+                            rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="mailto:your.email@example.com" class="social-link" aria-label="Email" title="Email"><i
+                                class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+
+                <div class="hero-image-wrapper" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                    <div class="hero-image-container">
+                        <div class="hero-image-ring"></div>
+                        <div class="hero-image-placeholder">
+                            <i class="fas fa-user"></i>
+                            <span>Profile Photo</span>
+                        </div>
+                    </div>
+                    <!-- Floating decorative elements -->
+                    <div class="floating-badge badge-1" aria-hidden="true"><i class="fas fa-code"></i></div>
+                    <div class="floating-badge badge-2" aria-hidden="true"><i class="fab fa-python"></i></div>
+                    <div class="floating-badge badge-3" aria-hidden="true"><i class="fab fa-js-square"></i></div>
+                </div>
+            </div>
+
+            <!-- Scroll Down Indicator -->
+            <a href="#about" class="scroll-indicator" aria-label="Scroll down to About section">
+                <div class="mouse">
+                    <div class="mouse-wheel"></div>
+                </div>
+                <span>Scroll Down</span>
+            </a>
+        </section>
+
+        <!-- ==============================
+             ABOUT SECTION
+        ============================== -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-tag"><i class="fas fa-user"></i> Introduction</span>
+                    <h2 class="section-title">About <span class="highlight">Me</span></h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-image-col" data-aos="fade-right" data-aos-delay="100">
+                        <div class="about-image-card">
+                            <div class="about-image-placeholder">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <div class="about-image-decoration"></div>
+                        </div>
+                    </div>
+
+                    <div class="about-content-col" data-aos="fade-left" data-aos-delay="200">
+                        <h3 class="about-heading">
+                            Aspiring Software Developer &amp; Tech Enthusiast
+                        </h3>
+                        <p class="about-text">
+                            I'm <strong>Poornima M</strong>, a motivated and curious 2nd-year
+                            <strong>B.E. Computer Science and Engineering</strong> student at
+                            <strong>Rajalakshmi Institute of Technology, Chennai</strong>. I am deeply
+                            passionate about programming, software development, and leveraging
+                            technology to solve real-world problems.
+                        </p>
+                        <p class="about-text">
+                            My journey in computer science has been driven by an eagerness to learn
+                            and grow. I enjoy exploring diverse domains including <strong>web
+                                development</strong>, <strong>data analysis</strong>, and
+                            <strong>emerging technologies</strong>. I believe in building a strong
+                            foundation in core concepts while staying updated with the latest trends
+                            in the tech industry.
+                        </p>
+                        <p class="about-text">
+                            Beyond academics, I actively participate in workshops, hackathons, and
+                            online courses to broaden my knowledge and sharpen my skills. I am always
+                            looking for opportunities to collaborate, learn, and contribute to
+                            meaningful projects.
+                        </p>
+
+                        <div class="about-info-cards">
+                            <div class="info-card">
+                                <div class="info-card-icon"><i class="fas fa-graduation-cap"></i></div>
+                                <div class="info-card-content">
+                                    <span class="info-label">Degree</span>
+                                    <span class="info-value">B.E. CSE</span>
+                                </div>
+                            </div>
+                            <div class="info-card">
+                                <div class="info-card-icon"><i class="fas fa-university"></i></div>
+                                <div class="info-card-content">
+                                    <span class="info-label">College</span>
+                                    <span class="info-value">RIT, Chennai</span>
+                                </div>
+                            </div>
+                            <div class="info-card">
+                                <div class="info-card-icon"><i class="fas fa-calendar-alt"></i></div>
+                                <div class="info-card-content">
+                                    <span class="info-label">Year</span>
+                                    <span class="info-value">2nd Year</span>
+                                </div>
+                            </div>
+                            <div class="info-card">
+                                <div class="info-card-icon"><i class="fas fa-chart-line"></i></div>
+                                <div class="info-card-content">
+                                    <span class="info-label">CGPA</span>
+                                    <span class="info-value">7.95</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href="#" class="btn btn-primary" download>
+                            <i class="fas fa-download"></i> Download Resume
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==============================
+             EDUCATION SECTION
+        ============================== -->
+        <section id="education" class="section education-section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-tag"><i class="fas fa-graduation-cap"></i> Academic Journey</span>
+                    <h2 class="section-title">My <span class="highlight">Education</span></h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="timeline" data-aos="fade-up" data-aos-delay="100">
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="timeline-card">
+                            <div class="timeline-badge">Currently Pursuing</div>
+                            <h3 class="timeline-title">Bachelor of Engineering (B.E.)</h3>
+                            <h4 class="timeline-subtitle">Computer Science and Engineering</h4>
+                            <p class="timeline-institution">
+                                <i class="fas fa-university"></i> Rajalakshmi Institute of Technology, Chennai
+                            </p>
+                            <p class="timeline-duration">
+                                <i class="fas fa-calendar-alt"></i> 2nd Year (Currently Pursuing)
+                            </p>
+                            <p class="timeline-cgpa">
+                                <i class="fas fa-chart-line"></i> CGPA: <strong>7.95</strong>
+                            </p>
+                            <p class="timeline-description">
+                                Studying core computer science subjects including Data Structures,
+                                Algorithms, Object-Oriented Programming, Database Management Systems,
+                                and Web Technologies. Actively involved in coding clubs, hackathons,
+                                and technical workshops.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker">
+                            <i class="fas fa-school"></i>
+                        </div>
+                        <div class="timeline-card">
+                            <h3 class="timeline-title">Higher Secondary Education</h3>
+                            <h4 class="timeline-subtitle">Class XII</h4>
+                            <p class="timeline-institution">
+                                <i class="fas fa-university"></i> <em>School name placeholder</em>
+                            </p>
+                            <p class="timeline-duration">
+                                <i class="fas fa-calendar-alt"></i> Completed
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker">
+                            <i class="fas fa-school"></i>
+                        </div>
+                        <div class="timeline-card">
+                            <h3 class="timeline-title">Secondary Education</h3>
+                            <h4 class="timeline-subtitle">Class X</h4>
+                            <p class="timeline-institution">
+                                <i class="fas fa-university"></i> <em>School name placeholder</em>
+                            </p>
+                            <p class="timeline-duration">
+                                <i class="fas fa-calendar-alt"></i> Completed
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==============================
+             SKILLS SECTION
+        ============================== -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-tag"><i class="fas fa-cogs"></i> My Arsenal</span>
+                    <h2 class="section-title">Technical <span class="highlight">Skills</span></h2>
+                    <div class="section-divider"></div>
+                    <p class="section-subtitle">Technologies and tools I work with</p>
+                </div>
+
+                <div class="skills-grid" data-aos="fade-up" data-aos-delay="100">
+                    <!-- Skill Card: C -->
+                    <div class="skill-card" data-aos="zoom-in" data-aos-delay="50">
+                        <div class="skill-icon-wrapper" style="--skill-color: #A8B9CC;">
+                            <span class="skill-icon-text">C</span>
+                        </div>
+                        <h4 class="skill-name">C</h4>
+                        <span class="skill-tag">Programming</span>
+                    </div>
+
+                    <!-- Skill Card: Python -->
+                    <div class="skill-card" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="skill-icon-wrapper" style="--skill-color: #3776AB;">
+                            <i class="fab fa-python"></i>
+                        </div>
+                        <h4 class="skill-name">Python</h4>
+                        <span class="skill-tag">Programming</span>
+                    </div>
+
+                    <!-- Skill Card: Java -->
+                    <div class="skill-card" data-aos="zoom-in" data-aos-delay="150">
+                        <div class="skill-icon-wrapper" style="--skill-color: #ED8B00;">
+                            <i class="fab fa-java"></i>
+                        </div>
+                        <h4 class="skill-name">Java</h4>
+                        <span class="skill-tag">Programming</span>
+                    </div>
+
+                    <!-- Skill Card: C++ -->
+                    <div class="skill-card" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="skill-icon-wrapper" style="--skill-color: #00599C;">
+                            <span class="skill-icon-text">C++</span>
+                        </div>
+                        <h4 class="skill-name">C++</h4>
+                        <span class="skill-tag">Programming</span>
+                    </div>
+
+                    <!-- Skill Card: HTML -->
+                    <div class="skill-card" data-aos="zoom-in" data-aos-delay="250">
+                        <div class="skill-icon-wrapper" style="--skill-color: #E34F26;">
+                            <i class="fab fa-html5"></i>
+                        </div>
+                        <h4 class="skill-name">HTML</h4>
+                        <span class="skill-tag">Web Development</span>
+                    </div>
+
+                    <!-- Skill Card: CSS -->
+                    <div class="skill-card" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="skill-icon-wrapper" style="--skill-color: #1572B6;">
+                            <i class="fab fa-css3-alt"></i>
+                        </div>
+                        <h4 class="skill-name">CSS</h4>
+                        <span class="skill-tag">Web Development</span>
+                    </div>
+
+                    <!-- Skill Card: JavaScript -->
+                    <div class="skill-card" data-aos="zoom-in" data-aos-delay="350">
+                        <div class="skill-icon-wrapper" style="--skill-color: #F7DF1E;">
+                            <i class="fab fa-js-square"></i>
+                        </div>
+                        <h4 class="skill-name">JavaScript</h4>
+                        <span class="skill-tag">Web Development</span>
+                    </div>
+
+                    <!-- Skill Card: MS Office -->
+                    <div class="skill-card" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="skill-icon-wrapper" style="--skill-color: #D83B01;">
+                            <i class="fas fa-file-word"></i>
+                        </div>
+                        <h4 class="skill-name">MS Office</h4>
+                        <span class="skill-tag">Productivity</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==============================
+             PROJECTS SECTION
+        ============================== -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-tag"><i class="fas fa-code-branch"></i> My Work</span>
+                    <h2 class="section-title">Featured <span class="highlight">Projects</span></h2>
+                    <div class="section-divider"></div>
+                    <p class="section-subtitle">Here are some projects I've worked on</p>
+                </div>
+
+                <!-- Project Filter Buttons -->
+                <div class="project-filters" data-aos="fade-up" data-aos-delay="100">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="web">Web</button>
+                    <button class="filter-btn" data-filter="python">Python</button>
+                    <button class="filter-btn" data-filter="data">Data & Analytics</button>
+                </div>
+
+                <div class="projects-grid" data-aos="fade-up" data-aos-delay="200">
+                    <!-- Project 1: MotoSphere -->
+                    <div class="project-card" data-category="web">
+                        <div class="project-image">
+                            <div class="project-image-placeholder">
+                                <i class="fas fa-motorcycle"></i>
+                                <span>MotoSphere</span>
+                            </div>
+                            <div class="project-overlay">
+                                <a href="#" class="project-link" title="Live Demo" target="_blank"
+                                    rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link" title="GitHub Repository" target="_blank"
+                                    rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">MotoSphere</h3>
+                            <p class="project-description">
+                                A comprehensive Bike Rental Management System that enables
+                                users to browse, book, and manage bike rentals efficiently.
+                                Features include user registration, bike listing, booking
+                                management, and an intuitive user interface.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                            <a href="#" class="btn btn-sm btn-outline" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-github"></i> View on GitHub
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Cybercrime Prediction -->
+                    <div class="project-card" data-category="data python">
+                        <div class="project-image">
+                            <div class="project-image-placeholder">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Cybercrime Prediction</span>
+                            </div>
+                            <div class="project-overlay">
+                                <a href="#" class="project-link" title="Live Demo" target="_blank"
+                                    rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link" title="GitHub Repository" target="_blank"
+                                    rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Cybercrime Prediction &amp; ATM Risk Analysis</h3>
+                            <p class="project-description">
+                                A data-driven project designed to identify high-risk ATM zones
+                                and help authorities understand suspicious cash withdrawal
+                                patterns. The system uses analytical techniques to predict
+                                potential cybercrime activities and enhance security measures.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Data Analysis</span>
+                            </div>
+                            <a href="#" class="btn btn-sm btn-outline" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-github"></i> View on GitHub
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Student Registration -->
+                    <div class="project-card" data-category="web">
+                        <div class="project-image">
+                            <div class="project-image-placeholder">
+                                <i class="fas fa-user-graduate"></i>
+                                <span>Student Registration</span>
+                            </div>
+                            <div class="project-overlay">
+                                <a href="#" class="project-link" title="Live Demo" target="_blank"
+                                    rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link" title="GitHub Repository" target="_blank"
+                                    rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Student Registration Website</h3>
+                            <p class="project-description">
+                                A web-based student registration system that streamlines the
+                                enrollment process. Features a clean user interface with form
+                                validation, data management capabilities, and a responsive
+                                layout for seamless access across devices.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                            <a href="#" class="btn btn-sm btn-outline" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-github"></i> View on GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==============================
+             CERTIFICATIONS SECTION
+        ============================== -->
+        <section id="certifications" class="section certifications-section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-tag"><i class="fas fa-certificate"></i> Credentials</span>
+                    <h2 class="section-title">Certifications &amp; <span class="highlight">Courses</span></h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="certifications-grid" data-aos="fade-up" data-aos-delay="100">
+                    <!-- Cert 1 -->
+                    <div class="cert-card" data-aos="fade-up" data-aos-delay="50">
+                        <div class="cert-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="cert-content">
+                            <h3 class="cert-title">Joy of Computing Using Python</h3>
+                            <p class="cert-issuer"><i class="fas fa-building"></i> NPTEL</p>
+                            <p class="cert-description">An in-depth course covering computational thinking,
+                                problem-solving techniques, and programming concepts using Python.</p>
+                        </div>
+                        <div class="cert-badge">
+                            <span class="badge-verified"><i class="fas fa-check-circle"></i> Certified</span>
+                        </div>
+                    </div>
+
+                    <!-- Cert 2 -->
+                    <div class="cert-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="cert-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="cert-content">
+                            <h3 class="cert-title">Infosys Springboard Courses</h3>
+                            <p class="cert-issuer"><i class="fas fa-building"></i> Infosys Springboard</p>
+                            <p class="cert-description">Completed multiple courses on the Infosys Springboard platform
+                                covering software development and technology fundamentals.</p>
+                        </div>
+                        <div class="cert-badge">
+                            <span class="badge-verified"><i class="fas fa-check-circle"></i> Certified</span>
+                        </div>
+                    </div>
+
+                    <!-- Cert 3 -->
+                    <div class="cert-card" data-aos="fade-up" data-aos-delay="150">
+                        <div class="cert-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="cert-content">
+                            <h3 class="cert-title">MongoDB Skill-a-thon 2026</h3>
+                            <p class="cert-issuer"><i class="fas fa-building"></i> MongoDB</p>
+                            <p class="cert-description">Participated in the MongoDB Skill-a-thon 2026, demonstrating
+                                skills in NoSQL database management and application development.</p>
+                        </div>
+                        <div class="cert-badge">
+                            <span class="badge-verified"><i class="fas fa-check-circle"></i> Certified</span>
+                        </div>
+                    </div>
+
+                    <!-- Cert 4 -->
+                    <div class="cert-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="cert-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="cert-content">
+                            <h3 class="cert-title">Programming &amp; Technical Certifications</h3>
+                            <p class="cert-issuer"><i class="fas fa-building"></i> Various Platforms</p>
+                            <p class="cert-description">Completed additional certifications in programming and technical
+                                subjects from various recognized online learning platforms.</p>
+                        </div>
+                        <div class="cert-badge">
+                            <span class="badge-verified"><i class="fas fa-check-circle"></i> Certified</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==============================
+             ACHIEVEMENTS SECTION
+        ============================== -->
+        <section id="achievements" class="section achievements-section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-tag"><i class="fas fa-trophy"></i> Milestones</span>
+                    <h2 class="section-title">Achievements &amp; <span class="highlight">Activities</span></h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="achievements-grid" data-aos="fade-up" data-aos-delay="100">
+                    <!-- Achievement Card 1 -->
+                    <div class="achievement-card" data-aos="flip-left" data-aos-delay="50">
+                        <div class="achievement-icon"><i class="fas fa-laptop-code"></i></div>
+                        <h3 class="achievement-title">Hackathons</h3>
+                        <p class="achievement-description">
+                            Participated in college-level and inter-college hackathons,
+                            collaborating with teams to build innovative solutions under
+                            time constraints.
+                        </p>
+                        <span class="achievement-tag">Competitions</span>
+                    </div>
+
+                    <!-- Achievement Card 2 -->
+                    <div class="achievement-card" data-aos="flip-left" data-aos-delay="100">
+                        <div class="achievement-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                        <h3 class="achievement-title">Workshops &amp; Seminars</h3>
+                        <p class="achievement-description">
+                            Attended various technical workshops and seminars on emerging
+                            technologies, programming best practices, and industry trends.
+                        </p>
+                        <span class="achievement-tag">Learning</span>
+                    </div>
+
+                    <!-- Achievement Card 3 -->
+                    <div class="achievement-card" data-aos="flip-left" data-aos-delay="150">
+                        <div class="achievement-icon"><i class="fas fa-code"></i></div>
+                        <h3 class="achievement-title">Coding Competitions</h3>
+                        <p class="achievement-description">
+                            Participated in coding challenges and competitive programming
+                            events, strengthening problem-solving and algorithmic skills.
+                        </p>
+                        <span class="achievement-tag">Competitions</span>
+                    </div>
+
+                    <!-- Achievement Card 4 -->
+                    <div class="achievement-card" data-aos="flip-left" data-aos-delay="200">
+                        <div class="achievement-icon"><i class="fas fa-users"></i></div>
+                        <h3 class="achievement-title">Technical Activities</h3>
+                        <p class="achievement-description">
+                            Active member of college technical clubs and communities,
+                            contributing to events and peer learning sessions.
+                        </p>
+                        <span class="achievement-tag">Community</span>
+                    </div>
+                </div>
+
+                <!-- Note for user to add more -->
+                <div class="achievements-note" data-aos="fade-up" data-aos-delay="300">
+                    <p><i class="fas fa-info-circle"></i>
+                        <em>Add specific achievement details — such as event names, awards,
+                            positions, and dates — to personalize this section further.</em>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==============================
+             CONTACT SECTION
+        ============================== -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-tag"><i class="fas fa-paper-plane"></i> Get In Touch</span>
+                    <h2 class="section-title">Contact <span class="highlight">Me</span></h2>
+                    <div class="section-divider"></div>
+                    <p class="section-subtitle">Feel free to reach out for collaborations, opportunities, or just to say
+                        hi!</p>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Info Cards -->
+                    <div class="contact-info-col" data-aos="fade-right" data-aos-delay="100">
+                        <div class="contact-card">
+                            <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-card-content">
+                                <h4>Email</h4>
+                                <a href="mailto:your.email@example.com">your.email@example.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-card-icon"><i class="fab fa-linkedin-in"></i></div>
+                            <div class="contact-card-content">
+                                <h4>LinkedIn</h4>
+                                <a href="#" target="_blank" rel="noopener noreferrer">linkedin.com/in/your-profile</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-card-icon"><i class="fab fa-github"></i></div>
+                            <div class="contact-card-content">
+                                <h4>GitHub</h4>
+                                <a href="#" target="_blank" rel="noopener noreferrer">github.com/your-username</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-card-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="contact-card-content">
+                                <h4>Location</h4>
+                                <p>Chennai, Tamil Nadu, India</p>
+                            </div>
+                        </div>
+
+                        <!-- Social Media Icons -->
+                        <div class="contact-social">
+                            <h4>Connect with me</h4>
+                            <div class="social-icons">
+                                <a href="#" class="social-icon-link" aria-label="GitHub" target="_blank"
+                                    rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                                <a href="#" class="social-icon-link" aria-label="LinkedIn" target="_blank"
+                                    rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="mailto:your.email@example.com" class="social-icon-link" aria-label="Email"><i
+                                        class="fas fa-envelope"></i></a>
+                                <a href="#" class="social-icon-link" aria-label="Twitter" target="_blank"
+                                    rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
+                                <a href="#" class="social-icon-link" aria-label="Instagram" target="_blank"
+                                    rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-col" data-aos="fade-left" data-aos-delay="200">
+                        <form class="contact-form" id="contactForm" novalidate>
+                            <div class="form-group">
+                                <label for="name" class="form-label">Full Name *</label>
+                                <div class="input-wrapper">
+                                    <i class="fas fa-user input-icon"></i>
+                                    <input type="text" id="name" name="name" class="form-input"
+                                        placeholder="Your full name" required autocomplete="name">
+                                </div>
+                                <span class="form-error" id="nameError"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email Address *</label>
+                                <div class="input-wrapper">
+                                    <i class="fas fa-envelope input-icon"></i>
+                                    <input type="email" id="email" name="email" class="form-input"
+                                        placeholder="Your email address" required autocomplete="email">
+                                </div>
+                                <span class="form-error" id="emailError"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject" class="form-label">Subject *</label>
+                                <div class="input-wrapper">
+                                    <i class="fas fa-tag input-icon"></i>
+                                    <input type="text" id="subject" name="subject" class="form-input"
+                                        placeholder="Subject of your message" required>
+                                </div>
+                                <span class="form-error" id="subjectError"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message" class="form-label">Message *</label>
+                                <div class="input-wrapper textarea-wrapper">
+                                    <i class="fas fa-comment-dots input-icon"></i>
+                                    <textarea id="message" name="message" class="form-input form-textarea"
+                                        placeholder="Write your message here..." rows="5" required></textarea>
+                                </div>
+                                <span class="form-error" id="messageError"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+                                <span class="btn-text"><i class="fas fa-paper-plane"></i> Send Message</span>
+                                <span class="btn-loading" style="display:none;"><i class="fas fa-spinner fa-spin"></i>
+                                    Sending...</span>
+                            </button>
+
+                            <!-- Form Success / Error Message -->
+                            <div class="form-status" id="formStatus"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==============================
+         FOOTER
+    ============================== -->
+    <footer class="footer">
+        <div class="footer-wave" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 100" preserveAspectRatio="none">
+                <path d="M0,40 C360,100 720,0 1080,50 C1260,75 1380,30 1440,40 L1440,100 L0,100 Z" fill="currentColor">
+                </path>
+            </svg>
+        </div>
+        <div class="container footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#home" class="footer-logo">
+                        <span class="logo-bracket">&lt;</span>
+                        <span class="logo-name">Poornima</span>
+                        <span class="logo-slash"> /</span>
+                        <span class="logo-bracket">&gt;</span>
+                    </a>
+                    <p class="footer-tagline">Aspiring Software Developer | BE CSE Student</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-social">
+                    <h4>Follow Me</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><i
+                                class="fab fa-github"></i></a>
+                        <a href="#" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i
+                                class="fab fa-linkedin-in"></i></a>
+                        <a href="mailto:your.email@example.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                        <a href="#" aria-label="Twitter" target="_blank" rel="noopener noreferrer"><i
+                                class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-divider"></div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> Poornima M. All rights reserved.</p>
+                <p class="footer-made">Made with <span class="heart" aria-label="love">💜</span> in Chennai</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==============================
+         BACK TO TOP BUTTON
+    ============================== -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top" title="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
